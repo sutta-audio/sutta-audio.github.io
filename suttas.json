@@ -10,7 +10,8 @@
   {"id": "mn34", "pali": "Cūḷagopālakasutta", "english": "The Shorter Discourse on the Cowherd", "about": "A wise cowherd brings his herd safely across a dangerous river. The Buddha compares the herd to the different kinds of disciples who cross the stream."},
   {"id": "mn44", "pali": "Cūḷavedallasutta", "english": "The Shorter Elaboration", "about": "The layman Visākha asks the nun Dhammadinnā about difficult points, up to the highest attainments of meditation. The Buddha fully endorses her answers."},
   {"id": "mn45", "pali": "Cūḷadhammasamādānasutta", "english": "The Shorter Discourse on Taking Up Practices", "about": "Taking up a practice may feel pleasant now and hurt later, or the reverse. The simile of the creeper shows how a small temptation grows."},
-  {"id": "mn47", "pali": "Vīmaṁsakasutta", "english": "The Inquirer", "about": "Some teachers prefer not to be examined. The Buddha invites his followers to investigate him closely, and gives them a detailed and demanding way to do it."}
+  {"id": "mn47", "pali": "Vīmaṁsakasutta", "english": "The Inquirer", "about": "Some teachers prefer not to be examined. The Buddha invites his followers to investigate him closely, and gives them a detailed and demanding way to do it."},
+  {"id": "mn10", "pali": "Satipaṭṭhānasutta", "english": "Mindfulness Meditation", "about": "One of the most important discourses on meditation. The Buddha explains how to develop mindfulness of the body, feelings, the mind and principles."}
  ],
  "credits_html": "<p>Voices: built with Indic-Speak from Bodhan AI / AI4Bharat; Indic Parler-TTS (AI4Bharat and Hugging Face); SYSPIN (SPIRE Lab, IISc Bengaluru); OpenVoice v2 (MyShell).</p>"
 }
