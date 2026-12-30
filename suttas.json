@@ -14,7 +14,8 @@
   {"id": "mn10", "pali": "Satipaṭṭhānasutta", "english": "Mindfulness Meditation", "about": "One of the most important discourses on meditation. The Buddha explains how to develop mindfulness of the body, feelings, the mind and principles."},
   {"id": "mn11", "pali": "Cūḷasīhanādasutta", "english": "The Shorter Discourse on the Lion’s Roar", "about": "The Buddha declares that the four stages of awakening are found only on his path, because no other teaching fully lets go of the idea of a self."},
   {"id": "mn110", "pali": "Cūḷapuṇṇamasutta", "english": "The Shorter Discourse on the Full-Moon Night", "about": "On a full-moon night, the Buddha explains that a good person can recognize both good and bad people, while a bad person can recognize neither."},
-  {"id": "mn111", "pali": "Anupadasutta", "english": "One by One", "about": "The Buddha praises Sāriputta’s wisdom and describes, step by step, how he gained insight through each stage of meditation."}
+  {"id": "mn111", "pali": "Anupadasutta", "english": "One by One", "about": "The Buddha praises Sāriputta’s wisdom and describes, step by step, how he gained insight through each stage of meditation."},
+  {"id": "mn112", "pali": "Chabbisodhanasutta", "english": "The Sixfold Purification", "about": "When someone claims to be awakened, neither accept nor reject it at once. The Buddha gives a series of detailed questions to ask, and the answers a truly awakened person would give."}
  ],
  "credits_html": "<p>Voices: built with Indic-Speak from Bodhan AI / AI4Bharat; Indic Parler-TTS (AI4Bharat and Hugging Face); SYSPIN (SPIRE Lab, IISc Bengaluru); OpenVoice v2 (MyShell).</p>"
 }
