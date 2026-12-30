@@ -4,8 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pali Sutta Audio</title>
-<meta name="claude:search" content="A plain, screen-reader-friendly page for listening to Buddhist suttas read aloud in Pali. Each sutta has an audio player, skip buttons, a download and a link to its text. Maroon header with a palm-leaf manuscript; an audiobook or podcast style listing.">
 <meta name="description" content="Suttas from the Majjhima Nikāya, the Middle Discourses of the Buddha, read aloud in Pali. The narrator and each speaker have their own voice.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pali Sutta Audio">
+<meta property="og:description" content="Suttas from the Majjhima Nikāya, the Middle Discourses of the Buddha, read aloud in Pali. The narrator and each speaker have their own voice.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%236e1a22'/%3E%3Cpath d='M12 8v16l13-8z' fill='%23e9c887'/%3E%3C/svg%3E">
 <style>
 @font-face{font-family:Andika;src:url(fonts/andika-latin-ext-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1EFF}
 @font-face{font-family:Andika;src:url(fonts/andika-latin-ext-700-normal.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1EFF}
@@ -269,9 +272,12 @@ for(const a of all){
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-skip],[data-seek]');if(!b)return;
   const a=b.closest('article').querySelector('audio');
-  ready(a,()=>{
-    if(b.dataset.seek){a.currentTime=+b.dataset.seek;a.play().catch(()=>{})}
-    else a.currentTime=Math.min(a.duration,Math.max(0,a.currentTime+ +b.dataset.skip))});
+  if(b.dataset.seek){
+    // start playing inside the click itself: iPhones refuse a play() that comes later
+    a.play().catch(()=>{});
+    const go=()=>{a.currentTime=+b.dataset.seek};
+    if(a.readyState)go();else a.addEventListener('loadedmetadata',go,{once:true});
+  }else ready(a,()=>{a.currentTime=Math.min(a.duration,Math.max(0,a.currentTime+ +b.dataset.skip))});
 });
 }
 </script>

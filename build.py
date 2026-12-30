@@ -78,7 +78,7 @@ def build():
     cfg = json.loads((HERE / "suttas.json").read_text(encoding="utf-8"))
     ready = [s for s in cfg["suttas"] if (HERE / "audio" / f"{s['id']}.m4a").exists()]
     ready.sort(key=lambda s: int(s["id"][2:]))
-    credits = cfg["credits_html"] or "<p><strong>Draft:</strong> voice model credits and the audio licence go here before the site is made public.</p>"
+    credits = cfg["credits_html"]
     page = (HERE / "template.html").read_text(encoding="utf-8")
     for k, v in {
         "TITLE": escape(cfg["title"]), "INTRO": escape(cfg["intro"]), "CREDITS": credits,
